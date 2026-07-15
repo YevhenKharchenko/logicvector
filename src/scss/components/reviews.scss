@@ -93,9 +93,9 @@
   display: flex;
   align-items: center;
   gap: 24px;
+  margin-top: auto;
 
   @include media(desktop) {
-    margin-top: auto;
   }
 }
 
