@@ -3,4 +3,4 @@ Disallow: /admin/
 Disallow: /private/
 Allow: /
 
-Sitemap: https://longshoreline.online/sitemap.xml
+Sitemap: https://logicvector.site/sitemap.xml

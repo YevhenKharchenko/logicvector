@@ -11,15 +11,15 @@
   margin-right: auto;
   background-image: url(../img/features/features-bg-mob.png);
   background-repeat: no-repeat;
-  background-position: top 184px center;
+  background-position: bottom center;
   background-size: auto;
 
   @include media(desktop) {
     padding-top: 150px;
-    padding-bottom: 270px;
+    padding-bottom: 161px;
     max-width: 1440px;
     background-image: url(../img/features/features-bg-desk.png);
-    background-position: top 256px left 189px;
+    background-position: top 150px right;
   }
 }
 
@@ -30,46 +30,35 @@
 
 .features-title {
   @include media(desktop) {
-  }
-}
-
-.features-subtitle {
-  margin-bottom: 368px;
-
-  @include media(desktop) {
-    margin-bottom: 22px;
-  }
-}
-
-.features-content-wrapper {
-  @include media(desktop) {
+    text-align: left;
+    margin-bottom: 90px;
   }
 }
 
 .features-list {
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: 20px;
 
   @include media(desktop) {
-    gap: 24px;
-    max-width: max-content;
-    margin-left: auto;
-    margin-right: 60px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 26px 88px;
   }
 }
 
 .features-list-item {
   display: flex;
   align-items: start;
-  gap: 8px;
+  gap: 4px;
 
   @include media(desktop) {
+    max-width: 454px;
   }
 }
 
 .features-icon {
-  min-width: 20px;
+  min-width: 36px;
 
   @include media(desktop) {
   }
@@ -81,23 +70,24 @@
 }
 
 .features-item-title {
-  font-family: 'Baloo 2', sans-serif;
-  font-weight: 600;
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 700;
   font-size: 20px;
-  line-height: 1.2;
-  color: #fd5f60;
-  margin-bottom: 8px;
+  line-height: 1.5;
+  text-transform: uppercase;
+  color: #13b8bb;
+  margin-bottom: 6px;
 
   @include media(desktop) {
   }
 }
 
 .features-item-text {
-  font-family: 'Nunito', sans-serif;
+  font-family: 'Manrope', sans-serif;
   font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
-  color: #2e3a4f;
+  color: #f5f9ff;
 
   @include media(desktop) {
   }

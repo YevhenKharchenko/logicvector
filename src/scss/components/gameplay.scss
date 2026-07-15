@@ -1,14 +1,21 @@
 .gameplay-section {
+  @include media(desktop) {
+  }
+}
+
+.gameplay-bg-wrapper {
   padding-top: 80px;
+  max-width: 375px;
+  margin-left: auto;
+  margin-right: auto;
 
   @include media(desktop) {
     padding-top: 150px;
+    max-width: 1440px;
   }
 }
 
 .gameplay-container {
-  @include media(desktop) {
-  }
 }
 
 .gameplay-title {
@@ -17,64 +24,83 @@
 }
 
 .gameplay-content-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
   @include media(desktop) {
+    flex-direction: row;
+    gap: 20px;
+    margin-left: 108px;
+  }
+}
+
+.gameplay-title-img {
+  margin-left: auto;
+  margin-right: auto;
+
+  @include media(desktop) {
+    margin: 0;
+    min-width: 522px;
   }
 }
 
 .gameplay-list {
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: 20px;
 
   @include media(desktop) {
-    flex-direction: row;
-    flex-wrap: wrap;
-    gap: 22px 20px;
+    gap: 78px;
   }
 }
 
 .gameplay-list-item {
+  @include media(desktop) {
+    max-width: 456px;
+
+    &:nth-child(2) {
+      margin-left: 108px;
+    }
+  }
+}
+
+.gameplay-item-title-wrapper {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 7px;
+  margin-bottom: 6px;
 
   @include media(desktop) {
-    gap: 20px;
-    width: 100%;
-    max-width: 413px;
+    gap: 12px;
   }
 }
 
-.gameplay-img {
-  min-width: 88px;
+.gameplay-item-img {
+  min-width: 39px;
 
-  @include media(desktop) {
-  }
-}
-
-.gameplay-item-text-wrapper {
   @include media(desktop) {
   }
 }
 
 .gameplay-item-title {
-  font-family: 'Baloo 2', sans-serif;
-  font-weight: 600;
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 700;
   font-size: 20px;
-  line-height: 1.2;
-  color: #fd5f60;
-  margin-bottom: 12px;
+  line-height: 1.5;
+  text-transform: uppercase;
+  color: #13b8bb;
 
   @include media(desktop) {
   }
 }
 
 .gameplay-item-text {
-  font-family: 'Nunito', sans-serif;
+  font-family: 'Manrope', sans-serif;
   font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
-  color: #2e3a4f;
+  color: #f5f9ff;
 
   @include media(desktop) {
   }

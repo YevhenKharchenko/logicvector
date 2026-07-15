@@ -1,5 +1,5 @@
 .context-menu {
-  background: #9acde8;
+  background: #010409;
   display: none;
   justify-content: center;
   align-items: center;
@@ -26,7 +26,7 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 36px;
+  gap: 32px;
 }
 
 .context-list-item {
@@ -36,11 +36,12 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  font-family: 'Nunito', sans-serif;
-  font-weight: 400;
+  font-family: 'Manrope', sans-serif;
+  font-weight: 700;
   font-size: 16px;
   line-height: 1.5;
-  color: #2e3a4f;
+  text-transform: uppercase;
+  color: #13b8bb;
   transition:
     color 0.3s ease-in-out,
     background 0.3s ease-in-out;
